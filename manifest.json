@@ -1,0 +1,9 @@
+{
+  "id": "orange-life-journal",
+  "name": "橙记 Orange Life",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.10",
+  "author": "Orange",
+  "description": "Keep a local journal, track goals and habits, and reflect on personal growth and films.",
+  "isDesktopOnly": false
+}
